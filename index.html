@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manoj Studio — Creative Web Designer &amp; Frontend Developer</title>
+  <meta name="description" content="Creative web design and animated websites built with HTML, CSS, JavaScript and AI-assisted workflows for founders and brands.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      #preloader { display: none !important; }
+      [data-reveal], [data-hero-stagger], .line-inner { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-brand">MANOJ // STUDIO</span>
+      <span class="preloader-line"></span>
+    </div>
+  </div>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="custom-cursor" aria-hidden="true">
+    <span class="cursor-ring"></span>
+    <span class="cursor-dot"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-mark" aria-label="Manoj Studio home">
+        <span>MANOJ</span>
+        <span class="brand-slash">//</span>
+        <span>STUDIO</span>
+      </a>
+
+      <div class="status-pill" aria-label="Availability status">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Available for Freelance</span>
+      </div>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#lab" class="nav-link">Redesign Lab</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="btn btn-primary btn-sm" data-magnetic>Start a Project &darr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow" data-hero-stagger>
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          CREATIVE WEB DESIGNER &middot; FOUNDER @ TECHFUSE (1M+ REACH)
+        </p>
+
+        <h1 class="hero-title" data-hero-stagger>
+          <span class="line-wrap"><span class="line-inner">Websites People</span></span>
+          <span class="line-wrap"><span class="line-inner">Actually <em class="title-serif">Stop For.</em></span></span>
+        </h1>
+
+        <p class="hero-subtitle" data-hero-stagger>
+          I craft stylish, animated, award-style websites using clean HTML, CSS, JavaScript &amp; AI-assisted workflows&mdash;built for founders and brands who refuse to look ordinary.
+        </p>
+
+        <div class="hero-actions" data-hero-stagger>
+          <a href="#lab" class="btn btn-outline" data-magnetic>Explore Redesign Lab &darr;</a>
+          <a href="#contact" class="btn btn-primary" data-magnetic>Start a Project &darr;</a>
+        </div>
+
+        <div class="hero-proof-bar" data-hero-stagger>
+          <div class="proof-item">
+            <span class="proof-label">CORE STACK</span>
+            <span class="proof-val">HTML5 &middot; CSS3 &middot; JavaScript</span>
+          </div>
+          <span class="proof-sep" aria-hidden="true"></span>
+          <div class="proof-item">
+            <span class="proof-label">MEDIA REACH</span>
+            <span class="proof-val">1M+ via @techfuse1</span>
+          </div>
+          <span class="proof-sep" aria-hidden="true"></span>
+          <div class="proof-item">
+            <span class="proof-label">CRAFT FOCUS</span>
+            <span class="proof-val">Motion &amp; High-Conversion UI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-bar" aria-hidden="true">
+        <div class="marquee-track">
+          <span>ANIMATED LANDING PAGES</span>
+          <span>&bull;</span>
+          <span>INTERACTIVE BRAND SITES</span>
+          <span>&bull;</span>
+          <span>MICRO-INTERACTIONS</span>
+          <span>&bull;</span>
+          <span>PURE HTML / CSS / JS</span>
+          <span>&bull;</span>
+          <span>ANIMATED LANDING PAGES</span>
+          <span>&bull;</span>
+          <span>INTERACTIVE BRAND SITES</span>
+          <span>&bull;</span>
+          <span>MICRO-INTERACTIONS</span>
+          <span>&bull;</span>
+          <span>PURE HTML / CSS / JS</span>
+          <span>&bull;</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab" class="section lab-section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-kicker">INTERACTIVE TRANSFORMATION</p>
+            <h2 class="section-title">Before vs. After Redesign Lab</h2>
+          </div>
+          <p class="section-desc">
+            Same fintech product. Drag the slider to see how flat 2016 corporate clutter transforms into a high-trust 2026 flagship launch page.
+          </p>
+        </div>
+
+        <div class="lab-controls" data-reveal>
+          <div class="control-group" role="group" aria-label="Comparison presets">
+            <button type="button" class="pill-btn" data-split-preset="88">Before (2016)</button>
+            <button type="button" class="pill-btn is-active" data-split-preset="50">50 / 50 Split</button>
+            <button type="button" class="pill-btn" data-split-preset="12">After (2026)</button>
+          </div>
+
+          <div class="control-group" role="group" aria-label="Redesign theme style">
+            <button type="button" class="pill-btn is-active" data-vibe-btn="volt" aria-pressed="true">Obsidian Volt</button>
+            <button type="button" class="pill-btn" data-vibe-btn="cream" aria-pressed="false">Editorial Paper</button>
+            <button type="button" class="pill-btn" data-vibe-btn="solaris" aria-pressed="false">Solaris Copper</button>
+          </div>
+        </div>
+
+        <div class="browser-frame" data-reveal>
+          <div class="browser-chrome">
+            <div class="browser-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-url">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>velocepay.com/launch</span>
+            </div>
+            <div class="browser-badge" id="lab-vibe-readout">THEME: OBSIDIAN VOLT</div>
+          </div>
+
+          <div id="split-stage" class="split-stage" style="--split: 50%;">
+            <span class="split-corner-badge badge-left" aria-hidden="true">BEFORE &middot; 2016</span>
+            <span class="split-corner-badge badge-right" aria-hidden="true">AFTER &middot; 2026</span>
+
+            <!-- BEFORE LAYER: Realistic Dated 2016 Enterprise Site -->
+            <div class="lab-layer lab-before" aria-label="Dated 2016 website design">
+              <div class="before-inner">
+                <div class="before-nav">
+                  <div class="before-brand">
+                    <span class="before-sq"></span>
+                    <span>VelocePay</span>
+                  </div>
+                  <div class="before-links">
+                    <span>Features</span><span>Pricing</span><span>Docs</span>
+                    <span class="before-login">Sign In</span>
+                  </div>
+                </div>
+
+                <div class="before-grid">
+                  <div class="before-copy">
+                    <span class="before-kicker">ENTERPRISE TREASURY SOFTWARE</span>
+                    <h3>Global Payment Operations for Growing Finance Teams</h3>
+                    <p>Manage cross-border payouts, reconcile invoices, and export monthly CSV reports from one legacy portal.</p>
+                    <div class="before-cta-row">
+                      <span class="before-btn-primary">Request Demo</span>
+                      <span class="before-btn-link">Read Brochure &rsaquo;</span>
+                    </div>
+                  </div>
+
+                  <div class="before-panel" aria-hidden="true">
+                    <div class="before-panel-head">Monthly Ledger Summary</div>
+                    <div class="before-table-row"><span>INR Settlement</span><span>&#8377;4,20,000</span></div>
+                    <div class="before-table-row"><span>Pending Invoices</span><span>14 items</span></div>
+                    <div class="before-table-row"><span>API Gateway</span><span>Active</span></div>
+                    <div class="before-table-row"><span>Last Sync</span><span>2 hrs ago</span></div>
+                  </div>
+                </div>
+
+                <div class="before-footer-strip">
+                  <span>&#10003; ISO Certified</span>
+                  <span>&#10003; 24/7 Email Ticket Support</span>
+                  <span>&#10003; Manual CSV Exports</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- AFTER LAYER: Real 2026 Award-Style Flagship Product UI -->
+            <div id="split-after" class="lab-layer lab-after" data-lab-theme="volt" aria-label="Modern 2026 animated redesign">
+              <div class="after-glow" aria-hidden="true"></div>
+              <div class="after-inner">
+                <div class="after-nav">
+                  <div class="after-logo">
+                    <span class="after-logo-mark"></span>
+                    <span>VELOCE</span>
+                  </div>
+                  <div class="after-nav-pills">
+                    <span>Treasury</span>
+                    <span>Live API</span>
+                    <span class="after-nav-cta">Open Sandbox &rarr;</span>
+                  </div>
+                </div>
+
+                <div class="after-grid">
+                  <div class="after-copy">
+                    <span class="after-badge">
+                      <span class="pulse-dot" aria-hidden="true"></span>
+                      REAL-TIME TREASURY ENGINE
+                    </span>
+                    <h3>Move capital at the speed of code.</h3>
+                    <p>Instant global payouts, automated reconciliation, and crisp visibility built for modern founders.</p>
+                    <div class="after-cta-row">
+                      <span class="after-primary-btn">Start Building &rarr;</span>
+                      <span class="after-ghost-btn">Live Telemetry</span>
+                    </div>
+                  </div>
+
+                  <!-- Realistic Interactive Product UI Card -->
+                  <div class="after-product-card">
+                    <div class="product-card-head">
+                      <div class="product-route">
+                        <span class="route-dot"></span>
+                        <span>BLR &rarr; SFO &middot; Instant Rail</span>
+                      </div>
+                      <span class="product-status">SETTLED</span>
+                    </div>
+
+                    <div class="product-amount-row">
+                      <div>
+                        <span class="product-sub">Net Volume (24h)</span>
+                        <div class="product-amount">$148,920<span class="amount-dec">.40</span></div>
+                      </div>
+                      <span class="product-delta">+18.4%</span>
+                    </div>
+
+                    <svg class="product-chart" viewBox="0 0 260 64" fill="none" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="afterSpark" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="currentColor" stop-opacity="0.28" />
+                          <stop offset="100%" stop-color="currentColor" stop-opacity="0" />
+                        </linearGradient>
+                      </defs>
+                      <path d="M2 52 C 35 48, 52 34, 86 38 C 118 42, 138 18, 174 21 C 204 24, 226 9, 258 6 L 258 62 L 2 62 Z" fill="url(#afterSpark)" />
+                      <path d="M2 52 C 35 48, 52 34, 86 38 C 118 42, 138 18, 174 21 C 204 24, 226 9, 258 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                      <circle cx="258" cy="6" r="3.5" fill="currentColor" />
+                    </svg>
+
+                    <div class="product-card-foot">
+                      <span>Latency <strong>14ms</strong></span>
+                      <span>FX Spread <strong>0.02%</strong></span>
+                      <span>Auto-Ledger <strong>ON</strong></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- DRAGGABLE SLIDER HANDLE -->
+            <div
+              id="split-handle"
+              class="split-handle"
+              role="slider"
+              tabindex="0"
+              aria-label="Before and after comparison slider"
+              aria-valuemin="5"
+              aria-valuemax="95"
+              aria-valuenow="50"
+            >
+              <div class="handle-line"></div>
+              <div class="handle-knob" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6"/><path d="m15 6 6 6-6 6"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-kicker">SELECTED CONCEPTS &amp; PROOF</p>
+            <h2 class="section-title">Interactive Work Showcase</h2>
+          </div>
+          <p class="section-desc">
+            Click the tactile switches, simulate live payment states, or inspect the shipped demos.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- CARD 1: TACTILE TC 01 -->
+          <article class="bento-card" data-spotlight data-tilt-card data-reveal>
+            <div class="bento-top">
+              <span class="bento-tag">INTERACTIVE HARDWARE UI</span>
+              <a href="https://lnkd.in/d8GDfdrm" target="_blank" rel="noopener noreferrer" class="bento-link">
+                View Live &nearr;
+              </a>
+            </div>
+            <h3>TACTILE TC 01</h3>
+            <p class="bento-copy">
+              Interactive browser hardware showcase engineered for crisp tactile response and tactile sound design.
+            </p>
+
+            <div class="keyboard-deck" aria-label="Interactive mechanical keyboard cluster">
+              <div class="deck-leds" aria-hidden="true">
+                <span class="led-dot" data-led></span>
+                <span class="led-dot" data-led></span>
+                <span class="led-dot" data-led></span>
+                <span class="deck-label">TC-01 // CHASSIS</span>
+              </div>
+              <div class="keycap-pad">
+                <button type="button" class="keycap" data-keycap="ESC"><span>ESC</span></button>
+                <button type="button" class="keycap" data-keycap="W"><span>W</span></button>
+                <button type="button" class="keycap" data-keycap="E"><span>E</span></button>
+                <button type="button" class="keycap keycap-volt" data-keycap="PLAY"><span>PLAY</span></button>
+                <button type="button" class="keycap" data-keycap="A"><span>A</span></button>
+                <button type="button" class="keycap" data-keycap="S"><span>S</span></button>
+                <button type="button" class="keycap" data-keycap="D"><span>D</span></button>
+                <button type="button" class="keycap" data-keycap="FN"><span>FN</span></button>
+                <button type="button" class="keycap keycap-wide" data-keycap="SPACE"><span>TACTILE // SPACE</span></button>
+              </div>
+            </div>
+            <p class="widget-hint" id="tactile-status">Click any switch to test travel &amp; audio click</p>
+          </article>
+
+          <!-- CARD 2: PAYSIM -->
+          <article class="bento-card" data-spotlight data-tilt-card data-reveal>
+            <div class="bento-top">
+              <span class="bento-tag">VISUAL FLOW INTERFACE</span>
+              <a href="https://lnkd.in/g95Veesw" target="_blank" rel="noopener noreferrer" class="bento-link">
+                View Project &nearr;
+              </a>
+            </div>
+            <h3>PaySim</h3>
+            <p class="bento-copy">
+              Visual payment state simulator with clean status hierarchy and real-time UI transitions.
+            </p>
+
+            <div class="paysim-terminal">
+              <div class="terminal-head">
+                <span>LIVE LEDGER STREAM</span>
+                <span class="terminal-amt" id="paysim-amount">&#8377;24,900.00</span>
+              </div>
+              <div id="paysim-rows" class="paysim-rows" aria-label="Interactive payment status rows">
+                <div class="paysim-row">
+                  <span>Checkout #104</span>
+                  <span class="state-pill state-settled" data-paysim-pill>Settled</span>
+                </div>
+                <div class="paysim-row">
+                  <span>Webhook #209</span>
+                  <span class="state-pill state-verified" data-paysim-pill>Verified</span>
+                </div>
+                <div class="paysim-row">
+                  <span>Payout #318</span>
+                  <span class="state-pill state-pending" data-paysim-pill>Pending</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" id="paysim-cycle-btn" class="mini-action-btn">
+              Simulate Payment Flow &orarr;
+            </button>
+          </article>
+
+          <!-- CARD 3: TECHFUSE -->
+          <article class="bento-card bento-card-accent" data-spotlight data-tilt-card data-reveal>
+            <div class="bento-top">
+              <span class="bento-tag">MEDIA &amp; REACH</span>
+              <a href="https://www.linkedin.com/in/manojdev18/" target="_blank" rel="noopener noreferrer" class="bento-link">
+                LinkedIn &nearr;
+              </a>
+            </div>
+            <h3>TechFuse (@techfuse1)</h3>
+            <div class="reach-display">
+              <span class="reach-number" id="reach-counter" data-target="1">1M+</span>
+              <span class="reach-label">Audience Reach across Instagram &amp; YouTube</span>
+            </div>
+
+            <div class="channel-bars" aria-hidden="true">
+              <div class="channel-bar-item">
+                <span>IG Reels</span>
+                <div class="channel-track"><span style="width: 88%"></span></div>
+              </div>
+              <div class="channel-bar-item">
+                <span>YT Shorts</span>
+                <div class="channel-track"><span style="width: 74%"></span></div>
+              </div>
+            </div>
+
+            <svg class="sparkline-svg" viewBox="0 0 260 56" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#D8FF4B" stop-opacity="0.34" />
+                  <stop offset="100%" stop-color="#D8FF4B" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <path d="M4 48 C 42 44, 62 34, 95 36 C 128 38, 148 18, 182 22 C 210 25, 232 9, 256 5 L 256 54 L 4 54 Z" fill="url(#sparkFill)" />
+              <path class="sparkline-path" d="M4 48 C 42 44, 62 34, 95 36 C 128 38, 148 18, 182 22 C 210 25, 232 9, 256 5" stroke="#D8FF4B" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+            <p class="bento-copy">
+              Visual storytelling &amp; tech content reaching builders, creators, and founders daily.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-kicker">WHAT WE BUILD</p>
+            <h2 class="section-title">Services &amp; Studio Workflow</h2>
+          </div>
+          <p class="section-desc">
+            Focused web design and front-end craft built with HTML, CSS, JavaScript and AI-assisted speed.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-spotlight data-reveal>
+            <div class="service-head">
+              <span class="service-num">01</span>
+              <svg class="service-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <h3>Animated Brand &amp; Portfolio Sites</h3>
+            <p>Custom editorial layouts, kinetic typography, and smooth scroll choreography that make your brand unforgettable.</p>
+          </article>
+
+          <article class="service-card" data-spotlight data-reveal>
+            <div class="service-head">
+              <span class="service-num">02</span>
+              <svg class="service-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>High-Converting Launch Pages</h3>
+            <p>Clear hero messaging, interactive product showcases, and responsive mobile polish built to convert visitors into leads.</p>
+          </article>
+
+          <article class="service-card" data-spotlight data-reveal>
+            <div class="service-head">
+              <span class="service-num">03</span>
+              <svg class="service-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/></svg>
+            </div>
+            <h3>Interactive UI &amp; Micro-Animations</h3>
+            <p>Custom hover depth, tactile controls, theme switchers, and smooth transitions without heavy bloated frameworks.</p>
+          </article>
+        </div>
+
+        <div class="process-strip" data-reveal aria-label="Three step studio workflow">
+          <div class="process-step">
+            <span class="step-label">STEP 01</span>
+            <h4>Share Your Goal</h4>
+            <p>Send a quick DM or email with your brand, inspiration, and what your site needs to achieve.</p>
+          </div>
+          <div class="process-arrow" aria-hidden="true">&rarr;</div>
+          <div class="process-step">
+            <span class="step-label">STEP 02</span>
+            <h4>Interactive Concept Preview</h4>
+            <p>Rapidly craft a live HTML, CSS &amp; JS prototype so you can test the motion and layout directly in your browser.</p>
+          </div>
+          <div class="process-arrow" aria-hidden="true">&rarr;</div>
+          <div class="process-step">
+            <span class="step-label">STEP 03</span>
+            <h4>Polish &amp; Launch</h4>
+            <p>Fine-tune responsiveness across desktop and mobile, verify performance, and ship ready-to-host files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card" data-spotlight data-reveal>
+          <p class="section-kicker">START A PROJECT</p>
+          <h2 class="contact-title">
+            Ready to make your first <span class="title-serif">3 seconds</span> unforgettable?
+          </h2>
+          <p class="contact-subtitle">
+            Select what you want to build, copy my email in one tap, or message me directly on LinkedIn.
+          </p>
+
+          <div class="project-selector" role="group" aria-label="Select project type">
+            <button type="button" class="pill-btn is-active" data-project-type="Brand Website" aria-pressed="true">Brand Website</button>
+            <button type="button" class="pill-btn" data-project-type="Launch Landing Page" aria-pressed="false">Launch Landing Page</button>
+            <button type="button" class="pill-btn" data-project-type="Redesign Concept" aria-pressed="false">Redesign Concept</button>
+          </div>
+
+          <div class="brief-box">
+            <span class="brief-label">QUICK INTRO LINE:</span>
+            <p id="brief-preview">Hi Manoj, I want to build an animated Brand Website for my business.</p>
+          </div>
+
+          <div class="contact-actions">
+            <button type="button" id="copy-email-btn" class="btn btn-primary" data-magnetic>
+              Copy Email: techfuse.business@gmail.com
+            </button>
+            <a href="https://www.linkedin.com/in/manojdev18/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-magnetic>
+              Message on LinkedIn &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Manoj Kushwaha &middot; Creative Web Designer &amp; Founder @ TechFuse</span>
+      <span>Built with Pure HTML5, CSS3 &amp; Vanilla JavaScript</span>
+    </div>
+  </footer>
+
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite">
+    Email copied: techfuse.business@gmail.com
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
